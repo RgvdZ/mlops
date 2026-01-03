@@ -1,0 +1,17 @@
+# Python virtual environments
+mlops/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# # ML artifacts (optional but recommended)
+# *.pkl
+# *.joblib
+# mlruns/
